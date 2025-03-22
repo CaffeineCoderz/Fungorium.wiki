@@ -1,28 +1,39 @@
-## Alapok
-> [!TIP]
-> Fejlesztés előtt nézd meg hogy nem e jött új commit, mert ha mergelve van akkor elösszőr `git pull` és utánna kezdj el fejleszteni.
+# ⚡ Fejlesztési Irányelvek
 
-> [!Warning]
-> Ha nem tudod miért úgy van a kód, nem érted a conflicban mi törént, miért úgy van írva, akkor előbb `KÉRDEZZ!`. Másik is dolgozott vele, lehet a funkció már kész van.
+## 🛠️ Alapok  
+> **💡 Tipp:** Mielőtt fejlesztésbe kezdesz, ellenőrizd, hogy érkezett-e új commit! Ha igen, először futtasd:  
+> ```sh
+> git pull
+> ```
+> Majd csak ezután kezdj el dolgozni.  
 
-## Branchek
+> **⚠️ Figyelmeztetés:** Ha nem érted, miért úgy van írva a kód, vagy nem tudod, mi történt egy conflict során, akkor **előbb kérdezz!**  
+> Valószínűleg más is dolgozott vele, és lehet, hogy a funkció már elkészült.  
 
-### Release branch:
+---
 
-> [!IMPORTANT]
-> Ez a healthy branch, amin a kódnak futnia kéne és a build folyamat mindenképp lekéne fusson, ez nem mindig sikerül de igyekezzünk rá. <br />
-> Merge: `Release branchről nem mergelünk semerre`
+## 🌿 Branchek  
 
-### Main branch:
-> [!NOTE]  
-> Itt totál széteshet a kód, de jobb lenne ha még menne és gyors debugg, lényegében fejlesztői branch ahonnan mindenki pull-ol.<br />
-> Pull requesben Merge: `Release branch <- Main`
+### 🚀 Release branch  
+> **❗ Fontos:** Ez a **stabil** branch, ahol a kódnak működnie kell, és a build folyamatnak sikeresen le kell futnia.  
+> * 🔄 **Merge szabály:** `Release branchről nem mergelünk semerre!`  
 
-### <Saját> branch 
-> [!NOTE]  
-> Itt fejlesztesz majd ha sikerül, nagyrészt legalábbis, azt minél többször pushold, mert a többiek is akkor tudnak jól fejleszteni.<br />
-> Pull requesben Merge: `Main <- <Saját> branch`
+---
 
-## Közérdekű infók:
-> [!Note]
-> Nincs JUnit használat a programban, a teszteket saját kezűleg írjuk.
+### 🔧 Main branch  
+> **ℹ️ Megjegyzés:**  
+> Itt a kód széteshet, de jó lenne, ha legalább minimálisan működne gyors debuggolás céljából.  
+> Ez lényegében a **fejlesztői branch**, ahonnan mindenki pull-ol.  
+> * 🔄 **Pull Request Merge szabály:** `Release branch ← Main`  
+
+---
+
+### 💻 <Saját> branch  
+> **ℹ️ Megjegyzés:**  
+> Itt dolgozol a saját fejlesztéseiden. Minél gyakrabban **pusholj**, hogy a többiek is tudjanak alkalmazkodni a változásaidhoz.  
+> * 🔄 **Pull Request Merge szabály:** `Main ← <Saját> branch`  
+
+---
+
+## 📌 Közérdekű infók  
+> **ℹ️ Megjegyzés:** A projektben **nincs JUnit tesztelés**. Minden tesztet **kézzel** írunk és futtatunk.  
