@@ -5,6 +5,9 @@
 > [!TIP]
 > Fejlesztés előtt nézd meg hogy nem e jött új commit, mert ha mergelve van akkor elösszőr `git pull` és utánna kezdj el fejleszteni.
 
+> [!Warning]
+> Ha nem tudod miért úgy van a kód, nem érted a conflicban mi törént, miért úgy van írva, akkor előbb `KÉRDEZZ!`. Másik is dolgozott vele, lehet a funkció már kész van.
+
 ## Branchek
 
 ### Release branch:
