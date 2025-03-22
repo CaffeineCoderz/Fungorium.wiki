@@ -2,13 +2,12 @@
 
 ## 🛠️ Alapok  
 
-### 🚀 Gyors kezdés  
+> ### 🚀 Gyors kezdés  
+> ```sh
+> git clone https://github.com/CaffeineCoderz/Fungorium.git
+> cd Fungorium
+> ```
 
-```sh
-git clone https://github.com/CaffeineCoderz/Fungorium.git
-cd Fungorium
-```
----
 
 > **💡 Tipp:** Mielőtt fejlesztésbe kezdesz, ellenőrizd, hogy érkezett-e új commit! Ha igen, először futtasd:  
 > ```sh
