@@ -23,6 +23,6 @@
 > Itt fejlesztesz majd ha sikerül, nagyrészt legalábbis, azt minél többször pushold, mert a többiek is akkor tudnak jól fejleszteni.<br />
 > Pull requesben Merge: `Main <- <Saját> branch`
 
-### Közérdekű infók:
-
-Nincs JUnit használat a programban, a teszteket sajátkezűleg írjuk.
+## Közérdekű infók:
+> [!Note]
+> Nincs JUnit használat a programban, a teszteket saját kezűleg írjuk.
