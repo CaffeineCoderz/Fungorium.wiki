@@ -2,7 +2,8 @@
 > # Szabályok
 
 ## Alapok
-Fejlesztés előtt nézd meg hogy nem e jött új commit, mert ha mergelve van akkor elösszőr `git pull` és utánna kezdj el fejleszteni.
+> [!TIP]
+> Fejlesztés előtt nézd meg hogy nem e jött új commit, mert ha mergelve van akkor elösszőr `git pull` és utánna kezdj el fejleszteni.
 
 ## Branchek
 
