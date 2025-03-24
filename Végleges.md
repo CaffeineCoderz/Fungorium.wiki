@@ -24,7 +24,7 @@
 11. ✅`speedSporeConsumed` SZ(absorbed hiany)
 12. `insectMoveWhileStunned`
 13. `growThreadDecomposingTektor`
-14. `insectMoveSuccess`
+14. ✅`insectMoveSuccess`
 15. ✅`stunSporeConsumed` SZ(absorbed hiany)
 16. ✅ SZAKJL `sporulateFurther`
 17. ✅ SZAKJL `TektonBreak`
