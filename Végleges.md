@@ -14,10 +14,11 @@
 1. ✅`growBodyDefTektonSuccess` Add Body for species hianya kulonben SZ
 2. `growThreadOneThreadTektonSuccess` nem kéne a fungusbodyhoz is hozzáadni a thredeket mint szekvencia diagramm alapján? különben SZ
 3. `growThreadDefTekton`
+4. `insectMoveToNewTektonSuccess` (Ilyen szekvencia nincs jelenleg)
 5. ✅`sporulateSuccess`
 6. ✅`disableCutSporeConsumed`SZ(absorbed hiany diagrammon)
 7. ✅`slowSporeConsumed` SZ(absorbed hiany diagrammon)
-8. `insectCutThreadWhileNoCutAbility`
+8. ✅`insectCutThreadWhileNoCutAbility`
 9. ✅`growBodyOnlyThreadTekton`
 10. `insectCutThread`
 11. ✅`speedSporeConsumed` SZ(absorbed hiany diagrammon)
