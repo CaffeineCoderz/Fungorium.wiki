@@ -46,11 +46,11 @@ for (Integer i = 0; i < atleast; i++) {
 3.  `FungusThread` 
 4.  ✅ `Insect` K, L, A, J  Csomos
 5.  ✅ `InsectEffect` (L)  Csomos
-6.  `Spore`
-7.  `DisableCutSpore`
-8.  `FastSpore`
-9.  `SlowSpore`
-10. `StunSpore`
+6.  `Spore` Csomos
+7.  `DisableCutSpore` Csomos
+8.  `FastSpore` Csomos
+9.  `SlowSpore` Csomos
+10. `StunSpore` Csomos
 11. `Tekton` L
 12. `DecreasingTekton` L Mador
 13. `DecomposingTekton` K, J L  Mador
