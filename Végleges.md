@@ -32,7 +32,8 @@
 
 Osztályok:
 1.  `Fungusbody` K A J L
-2.  `FungusSpecies` K A   Mador
+2.  `FungusSpecies` K A    
+             Mador GrowTheadben a fungus body beállítás hiányzik később lehet problem lesz
 3.  `FungusThread` 
 4.  `Insect`  Csomos
 5.  ✅ `InsectEffect` (L)  Csomos
