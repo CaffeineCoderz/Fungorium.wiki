@@ -48,7 +48,7 @@ Osztályok:
 8.  ✅ `FastSpore` K, L, J, A 
 9.  ✅ `SlowSpore` K, L, J, A 
 10. ✅ `StunSpore` K, L, J, A 
-11. ✅ `Tekton` K, L, A, J  Csomos
+11. ✅ `Tekton` K, L, A, J 
 12. ✅ `DecreasingTekton` K, A, J, L
 13. ✅ `DecomposingTekton` K, A, J, L
 14. ✅ `OneThreadTekton` K, A, J, L
