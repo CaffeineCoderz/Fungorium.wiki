@@ -32,7 +32,7 @@
 
 Osztályok:
 1.  `Fungusbody` K A J L
-2.  `FungusSpecies` K A    
+2.  ✅ `FungusSpecies` K A J L    
 > Mador: GrowTheadben a fungus body beállítás hiányzik később lehet problem lesz
 > Absorbed problem: growBody függvényben a spora törlésnél nem az absorbedot hívjuk meg hanem a removesporet
 ```
