@@ -56,5 +56,6 @@ Osztályok:
 16. ✅ `Logger` K, A, J, L
 17. ✅ `RandomGenerator` 
 > Jelenleg ezt nem használjuk, eddig rendben, de tekton törésnél és spórák fajtáinak kiosztásához kell majd
+> Javadoc missing, majd ha kész a tektontörés akk kiegészitendő
 18. ✅ `Icontrol` J, Sz
 
