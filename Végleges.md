@@ -6,6 +6,7 @@
 > 3. `A` - attribúmok jók (Statikus diagram alapján) 
 > 4. `F` - függvények jók (Statikus diagram alapján meg van e mind)
 > 5. `J` - Javadoc kommentek helyesek (Függvény alapján)
+> 6. `L` - Jók a logok
 
 Tesztesetek:
 1. `growBodyDefTektonSuccess`
@@ -27,7 +28,7 @@ Tesztesetek:
 
 
 Osztályok:
-1.  `Fungusbody`
+1.  `Fungusbody` L
 2.  `FungusSpecies`
 3.  `FungusThread`
 4.  `Insect`
@@ -37,12 +38,12 @@ Osztályok:
 8.  `FastSpore`
 9.  `SlowSpore`
 10. `StunSpore`
-11. `Tekton`
-12. `DecreasingTekton`
-13. `DecomposingTekton`
-14. `OneThreadTekton`
-15. `OnlyThreadTekton`
-16. `Logger`
+11. `Tekton` L
+12. `DecreasingTekton` L 
+13. `DecomposingTekton` L 
+14. `OneThreadTekton` L 
+15. `OnlyThreadTekton` L
+16. ✅ `Logger` Sz, K, A, F, J, L
 17. `RandomGenerator`
 
 
