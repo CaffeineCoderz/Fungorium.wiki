@@ -36,13 +36,13 @@ Osztályok:
 > Mador: GrowTheadben a fungus body beállítás hiányzik később lehet problem lesz
 > destoryBody fv: destroyThread törli a messzebbi fungusbodyhoz tartozó threadeket is
 3.  `FungusThread` 
-4.  ✅ `Insect` K, L, A, J  Csomos
-5.  ✅ `InsectEffect` J  Csomos
-6.  ✅ `Spore` K, L, J, A   Csomos
-7.  ✅ `DisableCutSpore` K, L, J, A Csomos
-8.  ✅ `FastSpore` K, L, J, A Csomos
-9.  ✅ `SlowSpore` K, L, J, A Csomos
-10. ✅ `StunSpore` K, L, J, A Csomos
+4.  ✅ `Insect` K, L, A, J  
+5.  ✅ `InsectEffect` J  
+6.  ✅ `Spore` K, L, J, A   
+7.  ✅ `DisableCutSpore` K, L, J, A 
+8.  ✅ `FastSpore` K, L, J, A 
+9.  ✅ `SlowSpore` K, L, J, A 
+10. ✅ `StunSpore` K, L, J, A 
 11. `Tekton` L
 12. ✅ `DecreasingTekton` K, A, J, L
 13. ✅ `DecomposingTekton` K, A, J, L
