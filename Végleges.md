@@ -12,7 +12,7 @@
 > Test.java
 > Tesztesetek:
 1. ✅`growBodyDefTektonSuccess` Add Body for species hianya kulonben SZ
-2. `growThreadOneThreadTektonSuccess` nem kéne a fungusbodyhoz is hozzáadni a thredeket mint szekvencia diagramm alapján? | illetve hol állítjuk be hogy canGrowThread | és miért van yes esetén is valami?
+2. `growThreadOneThreadTektonSuccess` nem kéne a fungusbodyhoz is hozzáadni a thredeket mint szekvencia diagramm alapján? különben SZ
 3. `growThreadDefTekton`
 4. `insectMoveToNewTektonSuccess` (Ilyen szekvencia nincs jelenleg)
 5. ✅`sporulateSuccess`
@@ -49,6 +49,6 @@ Osztályok:
 14. ✅ `OneThreadTekton` K, A, J, L
 15. ✅ `OnlyThreadTekton` K, A, J, L
 16. ✅ `Logger` K, A, J, L
-17. `RandomGenerator` (Ezt jelenleg nem használjuk sehol, tekton törésnél és a spórák fajtáinak kiosztásánál lenne jó) Csomos
+17. `RandomGenerator` Csomos
 18. ✅ `Icontrol` J, Sz
 
