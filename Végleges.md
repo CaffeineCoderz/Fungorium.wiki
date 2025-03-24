@@ -41,7 +41,7 @@ Osztályok:
 6.  ✅ `Spore` K, L, J, A   Csomos
 7.  `DisableCutSpore` Csomos
 8.  `FastSpore` Csomos
-9.  `SlowSpore` Csomos
+9.  ✅ `SlowSpore` K, L, J, A Csomos
 10. `StunSpore` Csomos
 11. `Tekton` L
 12. ✅ `DecreasingTekton` K, A, J, L
