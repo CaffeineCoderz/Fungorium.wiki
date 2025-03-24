@@ -11,7 +11,7 @@
 > [!Important]
 > Test.java
 > Tesztesetek:
-1. `growBodyDefTektonSuccess`
+1. `growBodyDefTektonSuccess` spore absortion kellene a removespore helyett
 2. `growThreadOneThreadTektonSuccess`
 3. `growThreadDefTekton`
 4. `insectMoveToNewTektonSuccess`
