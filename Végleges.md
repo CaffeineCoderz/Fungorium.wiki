@@ -32,7 +32,7 @@
 
 Osztályok:
 1.  `Fungusbody` K A J L
-2.  `FungusSpecies` Mador
+2.  `FungusSpecies` K A   Mador
 3.  `FungusThread` 
 4.  `Insect` 
 5.  `InsectEffect`
