@@ -1,11 +1,11 @@
 # Ellenőrzés
 > [!Note]
 > ### Jelmagyarázat: 
-> 1. Sz - szekvencia alapján jó
-> 2. K - Konstruktor jó (Statikus diagram alapján) 
-> 3. A - attribúmok jók (Statikus diagram alapján) 
-> 4. F - függvények jók (Statikus diagram alapján meg van e mind)
-> 5. J - Javadoc kommentek helyesek (Függvény alapján)
+> 1. `Sz` - szekvencia alapján jó
+> 2. `K` - Konstruktor jó (Statikus diagram alapján) 
+> 3. `A` - attribúmok jók (Statikus diagram alapján) 
+> 4. `F` - függvények jók (Statikus diagram alapján meg van e mind)
+> 5. `J` - Javadoc kommentek helyesek (Függvény alapján)
 
 Tesztesetek:
 1. `growBodyDefTektonSuccess`
@@ -24,26 +24,27 @@ Tesztesetek:
 14. `insectMoveSuccess`
 15. `stunSporeConsumed`
 16. `sporulateFurther`
-17. `main`
+
 
 Osztályok:
-1. Fungusbody 
-2. FungusSpecies
-3. FungusThread
-4. Insect
-5. InsectEffect
-6. Spore
-7. DisableCutSpore
-8. FastSpore
-9. SlowSpore
-10. StunSpore
-11. Tekton
-12. DecreasingTekton
-13. DecomposingTekton
-14. OneThreadTekton
-15. OnlyThreadTekton
-16. Logger
-17. RandomGenerator
+1.  `Fungusbody`
+2.  `FungusSpecies`
+3.  `FungusThread`
+4.  `Insect`
+5.  `InsectEffect`
+6.  `Spore`
+7.  `DisableCutSpore`
+8.  `FastSpore`
+9.  `SlowSpore`
+10. `StunSpore`
+11. `Tekton`
+12. `DecreasingTekton`
+13. `DecomposingTekton`
+14. `OneThreadTekton`
+15. `OnlyThreadTekton`
+16. `Logger`
+17. `RandomGenerator`
+
 
 > [!Important]
 > Test.java
