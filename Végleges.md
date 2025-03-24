@@ -11,7 +11,7 @@
 > [!Important]
 > Test.java
 > Tesztesetek:
-1. `growBodyDefTektonSuccess` Add Body for species hianya
+1. `growBodyDefTektonSuccess` Add Body for species hianya kulonben SZ
 2. `growThreadOneThreadTektonSuccess`
 3. `growThreadDefTekton`
 4. `insectMoveToNewTektonSuccess`
