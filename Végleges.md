@@ -52,8 +52,8 @@ for (Integer i = 0; i < atleast; i++) {
 9.  `SlowSpore`
 10. `StunSpore`
 11. `Tekton` L
-12. `DecreasingTekton` L 
-13. `DecomposingTekton` K, J L 
+12. `DecreasingTekton` L Mador
+13. `DecomposingTekton` K, J L  Mador
 14. ✅ `OneThreadTekton` K, A, J, L
 15. ✅ `OnlyThreadTekton` K, A, J, L
 16. ✅ `Logger` K, A, J, L
