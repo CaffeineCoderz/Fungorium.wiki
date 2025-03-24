@@ -4,9 +4,8 @@
 > 1. `Sz` - szekvencia alapján jó
 > 2. `K` - Konstruktor jó (Statikus diagram alapján) 
 > 3. `A` - attribúmok jók (Statikus diagram alapján) 
-> 4. `F` - függvények jók (Statikus diagram alapján meg van e mind)
-> 5. `J` - Javadoc kommentek helyesek (Függvény alapján)
-> 6. `L` - Jók a logok
+> 4. `J` - Javadoc kommentek helyesek (Függvény alapján)
+> 5. `L` - Jók a logok
 
 Tesztesetek:
 1. `growBodyDefTektonSuccess`
@@ -29,10 +28,10 @@ Tesztesetek:
 
 
 Osztályok:
-1.  `Fungusbody` L
+1.  `Fungusbody` K A J L
 2.  `FungusSpecies`
-3.  `FungusThread`
-4.  `Insect`
+3.  `FungusThread` 
+4.  `Insect` 
 5.  `InsectEffect`
 6.  `Spore`
 7.  `DisableCutSpore`
