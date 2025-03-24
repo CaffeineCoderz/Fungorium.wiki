@@ -35,7 +35,7 @@ Osztályok:
 2.  `FungusSpecies` K A   Mador
 3.  `FungusThread` 
 4.  `Insect`  Csomos
-5.  `InsectEffect`  Csomos
+5.  ✅ `InsectEffect` (L)  Csomos
 6.  `Spore`
 7.  `DisableCutSpore`
 8.  `FastSpore`
