@@ -12,7 +12,7 @@
 > Test.java
 > Tesztesetek:
 1. ✅`growBodyDefTektonSuccess` Add Body for species hianya kulonben SZ
-2. `growThreadOneThreadTektonSuccess`
+2. `growThreadOneThreadTektonSuccess` nem kéne a fungusbodyhoz is hozzáadni a thredeket mint szekvencia diagramm alapján?
 3. `growThreadDefTekton`
 4. `insectMoveToNewTektonSuccess` (Ilyen szekvencia nincs jelenleg)
 5. ✅`sporulateSuccess`
