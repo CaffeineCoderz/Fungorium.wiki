@@ -37,8 +37,6 @@
 
 Osztályok:
 1.  `Fungusbody` K A J L Mador
-
-> Sporulatben a szomszéd szomszédjának csekkolása kell hogy a sporulatet meghívó tekton ne kapjon vissza spórát
 2.  ✅ `FungusSpecies` K A J L    
 > Mador: GrowTheadben a fungus body beállítás hiányzik később lehet problem lesz
 > destoryBody fv: destroyThread törli a messzebbi fungusbodyhoz tartozó threadeket is
@@ -50,7 +48,7 @@ Osztályok:
 8.  ✅ `FastSpore` K, L, J, A 
 9.  ✅ `SlowSpore` K, L, J, A 
 10. ✅ `StunSpore` K, L, J, A 
-11. `Tekton` K, L, A, J  Csomos
+11. ✅ `Tekton` K, L, A, J  Csomos
 12. ✅ `DecreasingTekton` K, A, J, L
 13. ✅ `DecomposingTekton` K, A, J, L
 14. ✅ `OneThreadTekton` K, A, J, L
