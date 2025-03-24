@@ -35,11 +35,13 @@ Osztályok:
 2.  `FungusSpecies` K A    
 > Mador: GrowTheadben a fungus body beállítás hiányzik később lehet problem lesz
 > Absorbed problem: growBody függvényben a spora törlésnél nem az absorbedot hívjuk meg hanem a removesporet
-```for (Integer i = 0; i < atleast; i++) {
+```
+for (Integer i = 0; i < atleast; i++) {
                 log.stepIn("thread.getTekton().removeSpore()");
                 thread.getTekton().removeSpore();
                 log.stepOut("thread.getTekton().removeSpore()", null);
-            }```
+            }
+```
 3.  `FungusThread` 
 4.  ✅ `Insect` K, L, A, J  Csomos
 5.  ✅ `InsectEffect` (L)  Csomos
