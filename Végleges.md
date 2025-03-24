@@ -45,6 +45,7 @@ Osztályok:
 15. `OnlyThreadTekton` L
 16. ✅ `Logger` Sz, K, A, F, J, L
 17. `RandomGenerator`
+18. ✅ `Icontrol` J, Sz
 
 
 > [!Important]
