@@ -11,20 +11,26 @@
 > [!Important]
 > Test.java
 > Tesztesetek:
-1. ✅`growBodyDefTektonSuccess` Add Body for species hianya kulonben SZ
-2. ✅`growThreadOneThreadTektonSuccess` nem kéne a fungusbodyhoz is hozzáadni a thredeket mint szekvencia diagramm alapján? különben SZ
+1. ✅`growBodyDefTektonSuccess` 
+> Add Body for species hianya kulonben SZ
+2. ✅`growThreadOneThreadTektonSuccess` 
+> nem kéne a fungusbodyhoz is hozzáadni a thredeket mint szekvencia diagramm alapján? különben SZ
 3. ✅`growThreadDefTekton`
 5. ✅`sporulateSuccess`
-6. ✅`disableCutSporeConsumed`SZ(absorbed hiany diagrammon)
-7. ✅`slowSporeConsumed` SZ(absorbed hiany diagrammon)
+6. ✅`disableCutSporeConsumed`
+> SZ(absorbed hiany diagrammon)
+7. ✅`slowSporeConsumed` 
+> SZ(absorbed hiany diagrammon)
 8. ✅`insectCutThreadWhileNoCutAbility`
 9. ✅`growBodyOnlyThreadTekton`
 10. ✅`insectCutThread`
-11. ✅`speedSporeConsumed` SZ(absorbed hiany diagrammon)
+11. ✅`speedSporeConsumed` 
+> SZ(absorbed hiany diagrammon)
 12. ✅`insectMoveWhileStunned`
 13. ✅`growThreadDecomposingTektor`
 14. ✅`insectMoveSuccess`
-15. ✅`stunSporeConsumed` SZ(absorbed hiany diagrammon)
+15. ✅`stunSporeConsumed` 
+> SZ(absorbed hiany diagrammon)
 16. ✅ SZAKJL `sporulateFurther`
 17. ✅ SZAKJL `TektonBreak`
 
@@ -48,6 +54,7 @@ Osztályok:
 14. ✅ `OneThreadTekton` K, A, J, L
 15. ✅ `OnlyThreadTekton` K, A, J, L
 16. ✅ `Logger` K, A, J, L
-17. ✅ `RandomGenerator` (Jelenleg ezt nem használjuk, eddig rendben, de tekton törésnél és spórák fajtáinak kiosztásához kell majd)
+17. ✅ `RandomGenerator` 
+> Jelenleg ezt nem használjuk, eddig rendben, de tekton törésnél és spórák fajtáinak kiosztásához kell majd
 18. ✅ `Icontrol` J, Sz
 
