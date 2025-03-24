@@ -25,6 +25,7 @@ Tesztesetek:
 14. `insectMoveSuccess`
 15. `stunSporeConsumed`
 16. `sporulateFurther`
+17. `TektonBreak`
 
 
 Osztályok:
