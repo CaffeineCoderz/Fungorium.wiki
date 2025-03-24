@@ -41,9 +41,9 @@ Osztályok:
 11. `Tekton` L
 12. `DecreasingTekton` L 
 13. `DecomposingTekton` L 
-14. `OneThreadTekton` L 
+14. `OneThreadTekton` K, A, J, L
 15. `OnlyThreadTekton` L
-16. ✅ `Logger` Sz, K, A, F, J, L
+16. ✅ `Logger` K, A, J, L
 17. `RandomGenerator`
 18. ✅ `Icontrol` J, Sz
 
