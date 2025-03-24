@@ -17,7 +17,7 @@
 4. `insectMoveToNewTektonSuccess`
 5. `sporulateSuccess`
 6. `disableCutSporeConsumed`
-7. `slowSporeConsumed`
+7. `slowSporeConsumed` SZ
 8. `insectCutThreadWhileNoCutAbility`
 9. `growBodyOnlyThreadTekton`
 10. `insectCutThread`
