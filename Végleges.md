@@ -49,6 +49,6 @@ Osztályok:
 14. ✅ `OneThreadTekton` K, A, J, L
 15. ✅ `OnlyThreadTekton` K, A, J, L
 16. ✅ `Logger` K, A, J, L
-17. `RandomGenerator`
+17. `RandomGenerator` Csomos
 18. ✅ `Icontrol` J, Sz
 
