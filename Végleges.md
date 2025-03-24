@@ -37,8 +37,8 @@ Osztályok:
 > destoryBody fv: destroyThread törli a messzebbi fungusbodyhoz tartozó threadeket is
 3.  `FungusThread` 
 4.  ✅ `Insect` K, L, A, J  Csomos
-5.  ✅ `InsectEffect` (L)  Csomos
-6.  `Spore` Csomos
+5.  ✅ `InsectEffect` J  Csomos
+6.  ✅ `Spore` K, L, J, A   Csomos
 7.  `DisableCutSpore` Csomos
 8.  `FastSpore` Csomos
 9.  `SlowSpore` Csomos
