@@ -19,7 +19,7 @@
 6. ✅`disableCutSporeConsumed`SZ(absorbed hiany diagrammon)
 7. ✅`slowSporeConsumed` SZ(absorbed hiany diagrammon)
 8. `insectCutThreadWhileNoCutAbility`
-9. `growBodyOnlyThreadTekton`
+9. ✅`growBodyOnlyThreadTekton`
 10. `insectCutThread`
 11. ✅`speedSporeConsumed` SZ(absorbed hiany diagrammon)
 12. `insectMoveWhileStunned`
