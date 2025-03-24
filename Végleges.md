@@ -44,7 +44,7 @@ Osztályok:
 9.  `SlowSpore` Csomos
 10. `StunSpore` Csomos
 11. `Tekton` L
-12. `DecreasingTekton` L Mador
+12. ✅ `DecreasingTekton` K, A, J, L
 13. ✅ `DecomposingTekton` K, A, J, L
 14. ✅ `OneThreadTekton` K, A, J, L
 15. ✅ `OnlyThreadTekton` K, A, J, L
