@@ -15,7 +15,7 @@
 2. `growThreadOneThreadTektonSuccess`
 3. `growThreadDefTekton`
 4. `insectMoveToNewTektonSuccess`
-5. `sporulateSuccess`
+5. ✅`sporulateSuccess`
 6. ✅`disableCutSporeConsumed`SZ(absorbed hiany)
 7. ✅`slowSporeConsumed` SZ(absorbed hiany)
 8. `insectCutThreadWhileNoCutAbility`
