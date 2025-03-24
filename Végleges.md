@@ -49,6 +49,6 @@ Osztályok:
 14. ✅ `OneThreadTekton` K, A, J, L
 15. ✅ `OnlyThreadTekton` K, A, J, L
 16. ✅ `Logger` K, A, J, L
-17. `RandomGenerator` Csomos
+17. `RandomGenerator` (Jelenleg ezt nem használjuk, eddig rendben, de tekton törésnél és spórák fajtáinak kiosztásához kell majd)
 18. ✅ `Icontrol` J, Sz
 
