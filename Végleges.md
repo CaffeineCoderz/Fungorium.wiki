@@ -39,10 +39,10 @@ Osztályok:
 4.  ✅ `Insect` K, L, A, J  Csomos
 5.  ✅ `InsectEffect` J  Csomos
 6.  ✅ `Spore` K, L, J, A   Csomos
-7.  `DisableCutSpore` Csomos
-8.  `FastSpore` Csomos
+7.  ✅ `DisableCutSpore` K, L, J, A Csomos
+8.  ✅ `FastSpore` K, L, J, A Csomos
 9.  ✅ `SlowSpore` K, L, J, A Csomos
-10. `StunSpore` Csomos
+10. ✅ `StunSpore` K, L, J, A Csomos
 11. `Tekton` L
 12. ✅ `DecreasingTekton` K, A, J, L
 13. ✅ `DecomposingTekton` K, A, J, L
