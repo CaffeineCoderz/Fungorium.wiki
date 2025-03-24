@@ -42,6 +42,7 @@ for (Integer i = 0; i < atleast; i++) {
                 log.stepOut("thread.getTekton().removeSpore()", null);
             }
 ```
+> destoryBody fv: destroyThread törli a messzebbi fungusbodyhoz tartozó threadeket is
 3.  `FungusThread` 
 4.  ✅ `Insect` K, L, A, J  Csomos
 5.  ✅ `InsectEffect` (L)  Csomos
