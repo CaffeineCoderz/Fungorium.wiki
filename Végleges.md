@@ -35,7 +35,7 @@ Osztályok:
 2.  ✅ `FungusSpecies` K A J L    
 > Mador: GrowTheadben a fungus body beállítás hiányzik később lehet problem lesz
 > destoryBody fv: destroyThread törli a messzebbi fungusbodyhoz tartozó threadeket is
-3.  `FungusThread` 
+3.  ✅ `FungusThread` K A J L
 4.  ✅ `Insect` K, L, A, J  
 5.  ✅ `InsectEffect` J  
 6.  ✅ `Spore` K, L, J, A   
