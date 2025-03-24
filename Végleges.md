@@ -7,7 +7,10 @@
 > 4. `J` - Javadoc kommentek helyesek (Függvény alapján)
 > 5. `L` - Jók a logok
 
-Tesztesetek:
+
+> [!Important]
+> Test.java
+> Tesztesetek:
 1. `growBodyDefTektonSuccess`
 2. `growThreadOneThreadTektonSuccess`
 3. `growThreadDefTekton`
@@ -47,7 +50,3 @@ Osztályok:
 17. `RandomGenerator`
 18. ✅ `Icontrol` J, Sz
 
-
-> [!Important]
-> Test.java
->
