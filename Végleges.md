@@ -9,7 +9,7 @@
 
 
 > [!Important]
-> Test.java
+> # Test.java
 > Tesztesetek:
 1. ✅`growBodyDefTektonSuccess` 
 > Add Body for species hianya kulonben SZ
@@ -34,8 +34,8 @@
 16. ✅ SZAKJL `sporulateFurther`
 17. ✅ SZAKJL `TektonBreak`
 
-
-Osztályok:
+> [!Important]
+> # Osztályok:
 1.  ✅ `Fungusbody` K A J L
 2.  ✅ `FungusSpecies` K A J L    
 > Mador: GrowTheadben a fungus body beállítás hiányzik később lehet problem lesz
