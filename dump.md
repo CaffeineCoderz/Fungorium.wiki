@@ -23,3 +23,48 @@
 >Összes Use-Case összegyűjtése
 > Tesztelési Terv
 >Tesztelést támogató segéd- és fordítóprogramok specifikálása
+
+
+### Ezeket csak itthagyom
+
+```java
+sporeNames = tekton.getSpores().stream()
+                    .map(spore -> {
+                        String sporeName = createdObjects.entrySet().stream()
+                                .filter(entry -> entry.getValue() == spore)
+                                .map(Map.Entry::getKey)
+                                .findFirst()
+                                .orElse("N/A");
+                        String sporeType = spore.getClass().getSimpleName();
+                        return sporeType + "(" + sporeName + ")";
+                    })
+                    .toList()
+                    .toString();
+
+
+public void processSporulateCommand(String[] parts) {
+    String name = parts[1];
+
+    if (!createdObjects.containsKey(name)) {
+        System.out.println("Hiba: Nem létezik ilyen nevű objektum: " + name);
+        return;
+    }
+
+    Object obj = createdObjects.get(name);
+    if (obj instanceof FungusBody) {
+        FungusBody body = (FungusBody) obj;
+        body.sporulate();
+
+        // Hozzáadjuk a spórákat a createdObjects-hez
+        int sporeIndex = 1;
+        for (Spore spore : body.getSpores()) {
+            String sporeName = name + "_spore" + sporeIndex++;
+            createdObjects.put(sporeName, spore);
+            System.out.println("Spóra létrehozva: " + sporeName);
+        }
+    } else {
+        System.out.println("Hiba: Nem lehet sporulálni ezt az objektumot: " + name);
+    }
+}
+
+```
