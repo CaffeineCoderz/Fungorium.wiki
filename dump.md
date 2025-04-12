@@ -68,3 +68,68 @@ public void processSporulateCommand(String[] parts) {
 }
 
 ```
+
+
+# Csak ötletelésnek hoztam létre egyenlőre!
+Ha swinget kell majd használni kezdhetünk valami ilyesmivel, ez még nem mostani probléma
+```java
+import javax.swing.*;
+import java.awt.*;
+import java.util.Map;
+import tektonTypes.Tekton;
+
+public class GameMap extends JFrame {
+    private JPanel gridPanel;
+    private Map<String, Tekton> tektons;
+
+    public GameMap(Map<String, Tekton> tektons) {
+        this.tektons = tektons;
+
+        setTitle("Tekton Map");
+        setSize(600, 600);
+        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+
+        // Create a grid layout (e.g., 10x10 grid)
+        int gridSize = (int) Math.sqrt(tektons.size());
+        gridPanel = new JPanel(new GridLayout(gridSize, gridSize));
+        add(gridPanel);
+
+        // Initialize the grid with Tekton states
+        for (Tekton tekton : tektons.values()) {
+            JLabel cell = new JLabel();
+            cell.setOpaque(true);
+            cell.setHorizontalAlignment(SwingConstants.CENTER);
+            cell.setVerticalAlignment(SwingConstants.CENTER);
+            cell.setBackground(getColorForState(tekton.getState())); // Initial state
+            cell.setText(tekton.getName());
+            gridPanel.add(cell);
+        }
+
+        setVisible(true);
+    }
+
+    // Update the grid based on Tekton states
+    public void updateGrid() {
+        Component[] cells = gridPanel.getComponents();
+        int i = 0;
+        for (Tekton tekton : tektons.values()) {
+            JLabel cell = (JLabel) cells[i++];
+            cell.setBackground(getColorForState(tekton.getState()));
+        }
+    }
+
+    // Map Tekton states to colors
+    private Color getColorForState(String state) {
+        switch (state) {
+            case "stable":
+                return Color.GREEN;
+            case "active":
+                return Color.YELLOW;
+            case "critical":
+                return Color.RED;
+            default:
+                return Color.GRAY;
+        }
+    }
+}
+```
