@@ -15,7 +15,7 @@
 ## MouseClick implementációk 
 > `#260 issue`
 
-## Threadek species szín szerinti színezése
-> `#245 issue`
+## Threadek, insectek, bodyk species szín szerinti színezése
+> `#245 issue` `244 issue`
 
 
