@@ -1,11 +1,16 @@
 ## Speciek összekötése az objektumokkal 
-### Norbi csinálja elv
-Az objektumok jelenleg nincsenek összekötve a speciesekkel, viszont ezt statikusan meglehet oldani egy config fájlal mivel tudjuk a speciesek nevét mert az is statikusan van beállítva.
+> ### Norbi csinálja elv
+> Az objektumok jelenleg nincsenek összekötve a speciesekkel, viszont ezt statikusan meglehet oldani egy config fájlal mivel tudjuk a speciesek nevét mert 
+> az is statikusan van beállítva.
 
 ## Tekton poziciók számításának optimalizálása
-### Levi csinálja elv
-A betöltés gyorsítása a cél.
-```ne tartsam meg és a már legenerált pályán lehelyezem a ketté tört tekton másolatát egy random pozícióba```
-Ezt a megoldást választottuk
+> ### Levi csinálja elv
+> A betöltés gyorsítása a cél.
+> ```ne tartsam meg és a már legenerált pályán lehelyezem a ketté tört tekton másolatát egy random pozícióba```
+> Ezt a megoldást választottuk
+
+## Körök száma és jelenlegi játékos jelző 
+> `#261 issue`
+
 
 
