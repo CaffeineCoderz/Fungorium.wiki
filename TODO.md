@@ -12,5 +12,8 @@
 ## Körök száma és jelenlegi játékos jelző 
 > `#261 issue`
 
+## MouseClick implementációk 
+> `#260 issue`
+
 
 
