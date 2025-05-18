@@ -7,10 +7,8 @@
 > ```ne tartsam meg és a már legenerált pályán lehelyezem a ketté tört tekton másolatát egy random pozícióba```
 > Ezt a megoldást választottuk
 
-## ✅Körök száma és jelenlegi játékos jelző 
-(Done) Attila
-> `#261 issue`
-
+## Growbody growthread hívások nem sikerülnek
+> kimegy a commprochoz a command, de azon belül az nthread meg az nbody null marad, vagyis nem sikerül a fonálnövesztés.
 
 ## MouseClick implementációk 
 > `#260 issue`
@@ -51,5 +49,6 @@ Itt az is baj hogy a statusview és a gamePanel jelenelg nem frissül mikor egy 
 (Done) Dominik 
 > ### csinálja
 
-## Growbody growthread hívások nem sikerülnek
-> kimegy a commprochoz a command, de azon belül az nthread meg az nbody null marad, vagyis nem sikerül a fonálnövesztés.
+## ✅Körök száma és jelenlegi játékos jelző 
+(Done) Attila
+> `#261 issue`
