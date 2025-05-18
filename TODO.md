@@ -16,7 +16,7 @@
 > `#260 issue`
 Itt az is baj hogy a statusview és a gamePanel jelenelg nem frissül mikor egy gombnyomás lemegy
 
-## Threadek, insectek, bodyk species szín szerinti színezése
+## ❗ Threadek, insectek✅, bodyk species szín szerinti színezése
 > `#245 issue` `244 issue`
 
 ## Threadek, insectek, bodyk specieshez rendelése
