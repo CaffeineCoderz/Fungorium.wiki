@@ -35,7 +35,8 @@
 > Kiválasztasz 1-2 objektumot kiválasztasz mellé kattintasz valamiért amikor eltünteti a statusviewokat akkor az alsó gombsávot is
 
 
-
+## Rovarok egybe vannak ha egy fonalon vannak.
+> elndítjátok a game-t akkor az az egy rovar valójában kettő egyben. Ha megeszitek ami látszik akkor kijön h alatta ott van egy FAST insect
 
 
 ## ✅ Body, Spóra, Insect image nagyság állítása a mapsize szerint
