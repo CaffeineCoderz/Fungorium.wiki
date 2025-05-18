@@ -15,7 +15,8 @@
 Itt az is baj hogy a statusview és a gamePanel jelenelg nem frissül mikor egy gombnyomás lemegy
 
 ## ❗ Threadek, insectek✅, bodyk species szín szerinti színezése
-> `#245 issue` `244 issue`
+> In progress A.D
+> `#245 issue` `244 issue done`
 
 ## Threadek, insectek, bodyk specieshez rendelése
 > a breakTekton nem fut le pl, mivel a threadnek nincs speciesje
