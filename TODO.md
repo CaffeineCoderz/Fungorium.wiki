@@ -30,6 +30,7 @@ Ha minden igaz akkor most a growBody és a sporulate esetén frissül a status �
 
 ## ❗ Rovarok egybe vannak ha egy fonalon vannak.
 > elndítjátok a game-t akkor az az egy rovar valójában kettő egyben. Ha megeszitek ami látszik akkor kijön h alatta ott van egy FAST insect
+>
 > A.D átállítottam egy másik threadre, A th2 re volt állítva az i2, de én azt jelenleg a mapon még nem látom. egyenlőre félkész mert erre még rákell majd ellenőrizni hogy biztos ezért volt e
 
 ## ✅ Threadek, insectek, bodyk species szín szerinti színezése
