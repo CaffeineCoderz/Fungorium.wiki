@@ -31,7 +31,8 @@
 > growbody és growthread is hasonló problémával küzd. A commproc parancs meghívódik, de ott nem jön létre nbody/nthread mert valamiért siekrtelen a hívás. Nem tudom hogy a modellben van e a hiba vagy a hiváskor nem stimmel valami a paraméterekkel
 
 
-## Object select jpanel bug
+## ✅ Object select jpanel bug
+(Done) Attila
 > Kiválasztasz 1-2 objektumot kiválasztasz mellé kattintasz valamiért amikor eltünteti a statusviewokat akkor az alsó gombsávot is
 
 
