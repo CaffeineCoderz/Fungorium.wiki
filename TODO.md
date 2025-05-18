@@ -1,8 +1,3 @@
-## ✅ Speciek összekötése az objektumokkal !!!csaka  statikus 4playerre működik!!!
-> ### Norbi csinálja elv
-> Az objektumok jelenleg nincsenek összekötve a speciesekkel, viszont ezt statikusan meglehet oldani egy config fájlal mivel tudjuk a speciesek nevét mert 
-> az is statikusan van beállítva.
-> statikus verzóval több playerre új konfig fájlok létrehozásával kezelhető az is
 
 ## Tekton poziciók számításának optimalizálása
 > ### Levi csinálja elv
@@ -32,14 +27,19 @@
 > growbody és growthread is hasonló problémával küzd. A commproc parancs meghívódik, de ott nem jön létre nbody/nthread mert valamiért siekrtelen a hívás. Nem tudom hogy a modellben van e a hiba vagy a hiváskor nem stimmel valami a paraméterekkel
 
 
-## ✅ Object select jpanel bug
-(Done) Attila
-> Kiválasztasz 1-2 objektumot kiválasztasz mellé kattintasz valamiért amikor eltünteti a statusviewokat akkor az alsó gombsávot is
-
-
 ## ❗ Rovarok egybe vannak ha egy fonalon vannak.
 > elndítjátok a game-t akkor az az egy rovar valójában kettő egyben. Ha megeszitek ami látszik akkor kijön h alatta ott van egy FAST insect
 > A.D átállítottam egy másik threadre, A th2 re volt állítva az i2, de én azt jelenleg a mapon még nem látom. egyenlőre félkész mert erre még rákell majd ellenőrizni hogy biztos ezért volt e
+
+## ✅ Speciek összekötése az objektumokkal !!!csaka  statikus 4playerre működik!!!
+> ### Norbi csinálja elv
+> Az objektumok jelenleg nincsenek összekötve a speciesekkel, viszont ezt statikusan meglehet oldani egy config fájlal mivel tudjuk a speciesek nevét mert 
+> az is statikusan van beállítva.
+> statikus verzóval több playerre új konfig fájlok létrehozásával kezelhető az is
+
+## ✅ Object select jpanel bug
+(Done) Attila
+> Kiválasztasz 1-2 objektumot kiválasztasz mellé kattintasz valamiért amikor eltünteti a statusviewokat akkor az alsó gombsávot is
 
 
 ## ✅ Body, Spóra, Insect image nagyság állítása a mapsize szerint
