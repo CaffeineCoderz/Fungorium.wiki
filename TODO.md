@@ -32,7 +32,7 @@
 > A.D átállítottam egy másik threadre, A th2 re volt állítva az i2, de én azt jelenleg a mapon még nem látom. egyenlőre félkész mert erre még rákell majd ellenőrizni hogy biztos ezért volt e
 
 ## ✅ Speciek összekötése az objektumokkal !!!csaka  statikus 4playerre működik!!!
-> ### Norbi csinálja elv
+(Done) Norbi
 > Az objektumok jelenleg nincsenek összekötve a speciesekkel, viszont ezt statikusan meglehet oldani egy config fájlal mivel tudjuk a speciesek nevét mert 
 > az is statikusan van beállítva.
 > statikus verzóval több playerre új konfig fájlok létrehozásával kezelhető az is
