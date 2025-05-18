@@ -10,9 +10,10 @@
 ## Growbody growthread hívások nem sikerülnek
 > kimegy a commprochoz a command, de azon belül az nthread meg az nbody null marad, vagyis nem sikerül a fonálnövesztés.
 
-## MouseClick implementációk 
+## ❗MouseClick implementációk 
 > `#260 issue`
 Itt az is baj hogy a statusview és a gamePanel jelenelg nem frissül mikor egy gombnyomás lemegy
+Ha minden igaz akkor most a growBody és a sporulate esetén frissül a status és a gamePanel is a többi művelethez ugyanúgy hozzá kell tenni majd
 
 ## 🏗️ Threadek, insectek✅, bodyk species szín szerinti színezése
 > In progress A.D
