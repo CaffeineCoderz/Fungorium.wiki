@@ -21,7 +21,7 @@
 ## Threadek, insectek, bodyk specieshez rendelése
 > a breakTekton nem fut le pl, mivel a threadnek nincs speciesje
 
-## Body, Spóra, Insect image nagyság állítása a mapsize szerint
+## ✅ Body, Spóra, Insect image nagyság állítása a mapsize szerint
 > ###  Dominik csinálja
 
 ## Spórák elhelyezése spóraszórás után
