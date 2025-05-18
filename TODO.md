@@ -1,7 +1,7 @@
 ## th1 és th2 valamiért egymásra kerül pedig th2 nem bridge
 ![image](https://github.com/user-attachments/assets/4566476c-2dd0-49ce-ae55-6141856cd3f6)
 
-## Tekton poziciók számításának optimalizálása
+## 🏗️ Tekton poziciók számításának optimalizálása
 > ### Levi csinálja elv
 > A betöltés gyorsítása a cél.
 > ```ne tartsam meg és a már legenerált pályán lehelyezem a ketté tört tekton másolatát egy random pozícióba```
@@ -14,7 +14,7 @@
 > `#260 issue`
 Itt az is baj hogy a statusview és a gamePanel jelenelg nem frissül mikor egy gombnyomás lemegy
 
-## ❗ Threadek, insectek✅, bodyk species szín szerinti színezése
+## 🏗️ Threadek, insectek✅, bodyk species szín szerinti színezése
 > In progress A.D
 > `#245 issue` `244 issue done`
 
