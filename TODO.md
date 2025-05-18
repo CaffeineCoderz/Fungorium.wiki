@@ -15,9 +15,9 @@
 Itt az is baj hogy a statusview és a gamePanel jelenelg nem frissül mikor egy gombnyomás lemegy
 Ha minden igaz akkor most a growBody és a sporulate esetén frissül a status és a gamePanel is a többi művelethez ugyanúgy hozzá kell tenni majd
 
-## 🏗️ Threadek✅, insectek✅, bodyk species szín szerinti színezése
-> In progress A.D
-> `#245 issue` `244 issue done`
+## ✅ Threadek, insectek, bodyk species szín szerinti színezése
+> DONE Domi
+> `#245 issue done` `244 issue done`
 
 ## Threadek, insectek, bodyk specieshez rendelése
 > a breakTekton nem fut le pl, mivel a threadnek nincs speciesje
