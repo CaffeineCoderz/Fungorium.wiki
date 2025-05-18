@@ -15,10 +15,6 @@
 Itt az is baj hogy a statusview és a gamePanel jelenelg nem frissül mikor egy gombnyomás lemegy
 Ha minden igaz akkor most a growBody és a sporulate esetén frissül a status és a gamePanel is a többi művelethez ugyanúgy hozzá kell tenni majd
 
-## ✅ Threadek, insectek, bodyk species szín szerinti színezése
-> DONE Domi
-> `#245 issue done` `244 issue done`
-
 ## Threadek, insectek, bodyk specieshez rendelése
 > a breakTekton nem fut le pl, mivel a threadnek nincs speciesje
 
@@ -35,6 +31,10 @@ Ha minden igaz akkor most a growBody és a sporulate esetén frissül a status �
 ## ❗ Rovarok egybe vannak ha egy fonalon vannak.
 > elndítjátok a game-t akkor az az egy rovar valójában kettő egyben. Ha megeszitek ami látszik akkor kijön h alatta ott van egy FAST insect
 > A.D átállítottam egy másik threadre, A th2 re volt állítva az i2, de én azt jelenleg a mapon még nem látom. egyenlőre félkész mert erre még rákell majd ellenőrizni hogy biztos ezért volt e
+
+## ✅ Threadek, insectek, bodyk species szín szerinti színezése
+> DONE Domi
+> `#245 issue done` `244 issue done`
 
 ## ✅ Speciek összekötése az objektumokkal !!!csaka  statikus 4playerre működik!!!
 (Done) Norbi
