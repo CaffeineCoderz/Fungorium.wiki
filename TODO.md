@@ -24,6 +24,7 @@
 
 ## Spórák elhelyezése spóraszórás után
 > jelenleg egy pontba gyűjtvea  jobb felső sarok irányába gyűlik az összes új spóra
+>
 > A.D: ha a spórák tektonja be lenne állítva a helyükre kerülénének sztem
 
 ## A fungus metódusok nem működnek rendesen
