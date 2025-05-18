@@ -2,7 +2,7 @@
 ![image](https://github.com/user-attachments/assets/4566476c-2dd0-49ce-ae55-6141856cd3f6)
 
 ## 🏗️ Tekton poziciók számításának optimalizálása
-> ### Levi csinálja elv
+> ### Levi csinálja elv ✅Levi
 > A betöltés gyorsítása a cél.
 > ```ne tartsam meg és a már legenerált pályán lehelyezem a ketté tört tekton másolatát egy random pozícióba```
 > Ezt a megoldást választottuk
