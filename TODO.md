@@ -37,4 +37,4 @@
 
 
 ## ✅ Body, Spóra, Insect image nagyság állítása a mapsize szerint
-> ###  Dominik csinálja
+> ### (Done) Dominik csinálja
