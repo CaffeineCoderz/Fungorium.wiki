@@ -18,6 +18,7 @@
 ## Threadek, insectek, bodyk species szín szerinti színezése
 > `#245 issue` `244 issue`
 
-## Body image nagyság állítása a mapsize szerint
-> asd
+## Body, Spóra, Insect image nagyság állítása a mapsize szerint
+> ###  Dominik csinálja
+
 
