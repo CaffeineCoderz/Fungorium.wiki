@@ -19,7 +19,8 @@ Ha minden igaz akkor most a growBody és a sporulate esetén frissül a status �
 > a breakTekton nem fut le pl, mivel a threadnek nincs speciesje
 
 
-## Spórák elhelyezése spóraszórás után
+## ✅Spórák elhelyezése spóraszórás után
+(Done) Attila
 > jelenleg egy pontba gyűjtvea  jobb felső sarok irányába gyűlik az összes új spóra
 >
 > A.D: ha a spórák tektonja be lenne állítva a helyükre kerülénének sztem
