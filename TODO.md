@@ -1,3 +1,5 @@
+## th1 és th2 valamiért egymásra kerül pedig th2 nem bridge
+![image](https://github.com/user-attachments/assets/4566476c-2dd0-49ce-ae55-6141856cd3f6)
 
 ## Tekton poziciók számításának optimalizálása
 > ### Levi csinálja elv
