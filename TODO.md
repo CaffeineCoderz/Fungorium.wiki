@@ -5,8 +5,7 @@ Az objektumok jelenleg nincsenek összekötve a speciesekkel, viszont ezt statik
 ## Tekton poziciók számításának optimalizálása
 ### Levi csinálja elv
 A betöltés gyorsítása a cél.
-```ne tartsam meg és a már legenerált pályán lehelyezem a ketté tört tekton másolatát egy random pozícióba
-dontsük el ezt pls. Mert nem akarom azt, hogy elkezdem megoldani, aztán mondjátok, hogy nem lesz jó```
+```ne tartsam meg és a már legenerált pályán lehelyezem a ketté tört tekton másolatát egy random pozícióba```
 Ezt a megoldást választottuk
 
 
