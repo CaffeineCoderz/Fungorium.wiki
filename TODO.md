@@ -1,7 +1,8 @@
-## Speciek összekötése az objektumokkal 
+## ✅ Speciek összekötése az objektumokkal !!!csaka  statikus 4playerre működik!!!
 > ### Norbi csinálja elv
 > Az objektumok jelenleg nincsenek összekötve a speciesekkel, viszont ezt statikusan meglehet oldani egy config fájlal mivel tudjuk a speciesek nevét mert 
 > az is statikusan van beállítva.
+> statikus verzóval több playerre új konfig fájlok létrehozásával kezelhető az is
 
 ## Tekton poziciók számításának optimalizálása
 > ### Levi csinálja elv
