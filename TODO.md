@@ -21,8 +21,6 @@
 ## Threadek, insectek, bodyk specieshez rendelése
 > a breakTekton nem fut le pl, mivel a threadnek nincs speciesje
 
-## ✅ Body, Spóra, Insect image nagyság állítása a mapsize szerint
-> ###  Dominik csinálja
 
 ## Spórák elhelyezése spóraszórás után
 > jelenleg egy pontba gyűjtvea  jobb felső sarok irányába gyűlik az összes új spóra
@@ -33,3 +31,10 @@
 
 ## Object select jpanel bug
 > Kiválasztasz 1-2 objektumot kiválasztasz mellé kattintasz valamiért amikor eltünteti a statusviewokat akkor az alsó gombsávot is
+
+
+
+
+
+## ✅ Body, Spóra, Insect image nagyság állítása a mapsize szerint
+> ###  Dominik csinálja
