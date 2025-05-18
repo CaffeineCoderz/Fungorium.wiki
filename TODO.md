@@ -29,3 +29,7 @@
 
 ## Az insect gombok továbbra se válnakj elérhetővé valamiért insect körben amikor insectet választunk ki
 >asd
+
+
+## Object select jpanel bug
+> Kiválasztasz 1-2 objektumot kiválasztasz mellé kattintasz valamiért amikor eltünteti a statusviewokat akkor az alsó gombsávot is
