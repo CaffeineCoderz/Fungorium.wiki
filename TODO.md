@@ -16,6 +16,7 @@
 > `#260 issue`
 
 ## Threadek, insectek, bodyk species szín szerinti színezése
+> ### Megpróbálom elkezdeni (Domi)
 > `#245 issue` `244 issue`
 
 
