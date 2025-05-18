@@ -18,6 +18,9 @@
 ## Threadek, insectek, bodyk species szín szerinti színezése
 > `#245 issue` `244 issue`
 
+## Threadek, insectek, bodyk specieshez rendelése
+> a breakTekton nem fut le pl, mivel a threadnek nincs speciesje
+
 ## Body, Spóra, Insect image nagyság állítása a mapsize szerint
 > ###  Dominik csinálja
 
