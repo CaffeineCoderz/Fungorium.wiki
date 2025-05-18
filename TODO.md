@@ -24,6 +24,7 @@
 
 ## Spórák elhelyezése spóraszórás után
 > jelenleg egy pontba gyűjtvea  jobb felső sarok irányába gyűlik az összes új spóra
+> A.D: ha a spórák tektonja be lenne állítva a helyükre kerülénének sztem
 
 ## A fungus metódusok nem működnek rendesen
 > growbody és growthread is hasonló problémával küzd. A commproc parancs meghívódik, de ott nem jön létre nbody/nthread mert valamiért siekrtelen a hívás. Nem tudom hogy a modellben van e a hiba vagy a hiváskor nem stimmel valami a paraméterekkel
