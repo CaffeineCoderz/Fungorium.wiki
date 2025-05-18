@@ -27,3 +27,5 @@
 ## A fungus metódusok nem működnek rendesen
 > growbody és growthread is hasonló problémával küzd. A commproc parancs meghívódik, de ott nem jön létre nbody/nthread mert valamiért siekrtelen a hívás. Nem tudom hogy a modellben van e a hiba vagy a hiváskor nem stimmel valami a paraméterekkel
 
+## Az insect gombok továbbra se válnakj elérhetővé valamiért insect körben amikor insectet választunk ki
+>asd
