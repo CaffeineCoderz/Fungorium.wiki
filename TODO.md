@@ -50,3 +50,6 @@ Itt az is baj hogy a statusview és a gamePanel jelenelg nem frissül mikor egy 
 ## ✅ Body, Spóra, Insect image nagyság állítása a mapsize szerint
 (Done) Dominik 
 > ### csinálja
+
+## Growbody growthread hívások nem sikerülnek
+> kimegy a commprochoz a command, de azon belül az nthread meg az nbody null marad, vagyis nem sikerül a fonálnövesztés.
