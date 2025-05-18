@@ -7,8 +7,10 @@
 > ```ne tartsam meg és a már legenerált pályán lehelyezem a ketté tört tekton másolatát egy random pozícióba```
 > Ezt a megoldást választottuk
 
-## Körök száma és jelenlegi játékos jelző 
+## ✅Körök száma és jelenlegi játékos jelző 
+(Done) Attila
 > `#261 issue`
+
 
 ## MouseClick implementációk 
 > `#260 issue`
