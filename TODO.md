@@ -1,4 +1,6 @@
-
+## Akció korlátok megadása
+> A.D: sporulálás max 1x körönként, növesztés többször mivel dupla növesztés is van, insect move is maradhat mivel ott is van fast slow stb
+> eatinsect csak 1x tud lefutni, 
 
 ## Growbody growthread hívások nem sikerülnek
 > kimegy a commprochoz a command, de azon belül az nthread meg az nbody null marad, vagyis nem sikerül a fonálnövesztés.
