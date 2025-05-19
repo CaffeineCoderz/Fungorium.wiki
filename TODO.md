@@ -1,3 +1,5 @@
+## A következő szekvencia után minden thread ami ahhoz kapcsolódott eltűnik túl hamar. Növesztettem threadet a szomszédos tektonra, odamozgattam azt a rovart, elvágtam a hidat, utolsó spórát szórtam az ahhoz tartozó body-ból. Ezután 2 körrel max minden thread eltűnt
+
 ##✅ Akció korlátok megadása 
 > A.D: sporulálás max 1x körönként, növesztés többször mivel dupla növesztés is van, insect move is maradhat mivel ott is van fast slow stb
 > eatinsect csak 1x tud lefutni, 
