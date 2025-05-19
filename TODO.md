@@ -12,13 +12,14 @@ Ha minden igaz akkor most a growBody és a sporulate esetén frissül a status �
 ## A fungus metódusok nem működnek rendesen
 > growbody és growthread is hasonló problémával küzd. A commproc parancs meghívódik, de ott nem jön létre nbody/nthread mert valamiért siekrtelen a hívás. Nem tudom hogy a modellben van e a hiba vagy a hiváskor nem stimmel valami a paraméterekkel
 
-## ❗ Rovarok egybe vannak ha egy fonalon vannak.
-> elndítjátok a game-t akkor az az egy rovar valójában kettő egyben. Ha megeszitek ami látszik akkor kijön h alatta ott van egy FAST insect
->
-> A.D átállítottam egy másik threadre, A th2 re volt állítva az i2, de én azt jelenleg a mapon még nem látom. egyenlőre félkész mert erre még rákell majd ellenőrizni hogy biztos ezért volt e
 
 ## Eltünt 👻 th1 és th2 valamiért egymásra kerül pedig th2 nem bridge
 ![image](https://github.com/user-attachments/assets/4566476c-2dd0-49ce-ae55-6141856cd3f6)
+
+## ✅ Rovarok egybe vannak ha egy fonalon vannak.
+> elndítjátok a game-t akkor az az egy rovar valójában kettő egyben. Ha megeszitek ami látszik akkor kijön h alatta ott van egy FAST insect
+>
+> A.D átállítottam egy másik threadre, A th2 re volt állítva az i2, de én azt jelenleg a mapon még nem látom. egyenlőre félkész mert erre még rákell majd ellenőrizni hogy biztos ezért volt e
 
 ## ✅T hreadek, insectek, bodyk specieshez rendelése 
 > a breakTekton nem fut le pl, mivel a threadnek nincs speciesje
