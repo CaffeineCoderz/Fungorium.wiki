@@ -47,7 +47,7 @@
 ## Gombok és kiválasztás
 
 - **Objektum kiválasztása**: Kattints a térképen egy objektumra (tekton, fonal, gombatest, rovar, spóra), hogy kijelöld.
-- **Akciógombok**: A kijelölt objektum(ok) alapján jelennek meg a lehetséges akciók (pl. "Növesztés", "Spóraszórás", "Mozgás").
+- **Akciógombok**: A kijelölt objektum(ok) alapján jelennek meg a lehetséges akciók (pl. "Növesztés", "Spóraszórás", "Mozgás" stb.).
 - **Cél kiválasztása**: Egyes akciók (pl. fonal növesztése, rovar mozgatása) után a játék felszólít, hogy válassz cél objektumot a térképen.
 
 ---
