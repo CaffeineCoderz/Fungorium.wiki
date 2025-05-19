@@ -1,4 +1,6 @@
-## Az insect move ha nem találod el a targetet átugorja az insect körét
+## Nem találod el a targetet átugorja az insect körét
+Ezeknél jön elő a probléma:
+- growThread, moveInsect, cutThread
 ```sh
 > It's ----->Insect4's turn.
 It's Insect4's turn. Enter a command:
