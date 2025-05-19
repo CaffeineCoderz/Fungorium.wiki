@@ -40,7 +40,7 @@
 
 - **Mozgás**: A rovarok a fonalakon keresztül mozoghatnak, a mozgás sebességét befolyásolhatják a spórák.
 - **Fonal elvágása**: Egy rovar elvághat egy fonalat, ha azon tartózkodik.
-- **Rovar megevése**: Egy gombatest megehet egy rovart, ha az a közelében van.
+- **Rovar megevése**: Egy gombafonál megehet egy rovart, ha az bénítva van és rajta tartózkodik.
 
 ---
 
