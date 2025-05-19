@@ -13,7 +13,7 @@ Ha minden igaz akkor most a growBody és a sporulate esetén frissül a status �
 > growbody és growthread is hasonló problémával küzd. A commproc parancs meghívódik, de ott nem jön létre nbody/nthread mert valamiért siekrtelen a hívás. Nem tudom hogy a modellben van e a hiba vagy a hiváskor nem stimmel valami a paraméterekkel
 
 
-## ☑ Eltünt 👻 th1 és th2 valamiért egymásra kerül pedig th2 nem bridge
+## ☑ Eltűnt 👻 th1 és th2 valamiért egymásra kerül pedig th2 nem bridge
 ![image](https://github.com/user-attachments/assets/4566476c-2dd0-49ce-ae55-6141856cd3f6)
 
 ## ✅ Rovarok egybe vannak ha egy fonalon vannak.
