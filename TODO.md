@@ -1,3 +1,6 @@
+## A gamepanelt a képernyő tetejéhez kéne megjeleníteni, így a gombok se lógnának ki a képrnyőből.
+> már próblom megoldani A.D
+
 ## Nem találod el a targetet átugorja az insect körét
 Ezeknél jön elő a probléma:
 - growThread, moveInsect, cutThread
