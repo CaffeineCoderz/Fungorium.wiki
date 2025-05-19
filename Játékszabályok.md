@@ -4,7 +4,6 @@
 
 - **A színes keret** a játéktábla körül mutatja, hogy éppen melyik játékos van soron.  
 - **Minden játékos csak a saját színével jelölt objektumokat** (gombatest, fonal, rovar, spóra) kezelheti, azaz csak a saját dolgait növesztheti, mozgathatja vagy használhatja fel.
-- Az ellenfél objektumaira nem hajthatsz végre akciókat. (hangya evés?)
 
 ---
 
