@@ -1,3 +1,10 @@
+## Az insect move ha nem találod el a targetet átugorja az insect körét
+```sh
+> It's ----->Insect4's turn.
+It's Insect4's turn. Enter a command:
+> Hiba: Nem lehet mozgatni ezt az objektumot: th5
+> It's ----->Fungus3's turn.
+```
 ## A következő szekvencia után minden thread ami ahhoz kapcsolódott eltűnik túl hamar. Növesztettem threadet a szomszédos tektonra, odamozgattam azt a rovart, elvágtam a hidat, utolsó spórát szórtam az ahhoz tartozó body-ból. Ezután 2 körrel max minden thread eltűnt
 
 ##✅ Akció korlátok megadása 
